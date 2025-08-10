@@ -1,0 +1,60 @@
+#include<iostream>
+using namespace std;
+
+int main() {
+
+    int arr[10]  = {23, 122, 41, 67};
+
+      
+    cout << "address of first memory block is " << arr << endl;
+    cout << arr[0] << endl;
+    cout << "address of first memory block is " << &arr[0] <<endl;
+
+    cout << "4th"<< *arr<< endl; 
+    cout << "5th :" << *arr  + 1 << endl;
+    cout << "6th :" << *(arr  + 1) << endl;
+    cout << "7th :" << (*arr) + 1 << endl;
+    cout << "8th :" << arr[2] << endl;
+    cout << "9th :" << *(arr+2) << endl;
+
+    int i = 3;
+    cout << "10th :"<< i[arr] <<endl;   // OR  arr[i]
+    cout << "11th :" << *(i +  arr) << endl; //OR *(arr + i)
+    
+     
+    /* 
+    int temp[10];
+    cout << sizeof(temp) << endl;
+    cout << "1st :" << sizeof(*temp) << endl;
+    cout << "2nd :" << sizeof(&temp) << endl; // 8 byte
+
+    int *ptr = &temp[0];
+    cout << "3rd :" << sizeof(ptr)  << endl;  // 8 byte 
+    cout << "4th :" << sizeof(*ptr) << endl;
+    cout << "5th :" << sizeof(&ptr) << endl;  // 8 byte
+    */
+    
+     /*
+    int a[20] = {1, 2, 3, 5};
+    cout << "->" << &a[0] << endl;
+    cout << "2nd :" << &a << endl;
+    cout << "3rd :" << a << endl; 
+
+    int *p = &a[0];
+    cout << p << endl;
+    cout << *p << endl;
+    cout << "->" << &p << endl;
+    */
+
+   // int arr[10];
+    
+    //ERROR   -> cannot change because symbol table in entry  ONLY pointer ma j change thashe 
+    // arr = arr + 1;
+
+    //  int *ptr = &arr[0];
+    //  cout << ptr << endl;
+    //  ptr = ptr + 1;
+    //  cout << ptr << endl;
+
+    return 0;
+}
